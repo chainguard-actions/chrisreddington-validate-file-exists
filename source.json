@@ -4,8 +4,13 @@
   "version": "v0.0.10",
   "commit_sha": "ff1ba041fbaa672eeb84a53b8c33ffd381c080f2",
   "url": "https://github.com/chrisreddington/validate-file-exists",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
-  "test_agent_version": "1",
-  "harden_agent_version": "1"
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/chrisreddington/validate-file-exists/v0.0.10/sha256-09c000fe70143ab300ce2546a5746cab8ad8aab7f43ccf10d44f1f37af725450.tar.gz",
+    "sha256": "09c000fe70143ab300ce2546a5746cab8ad8aab7f43ccf10d44f1f37af725450",
+    "size_bytes": 499755
+  }
 }
